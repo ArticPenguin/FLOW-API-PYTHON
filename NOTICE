@@ -1,0 +1,20 @@
+FLOW-API-PYTHON
+Copyright 2026 fast1597
+
+이 제품은 Apache License 2.0 하에 배포됩니다.
+
+---
+
+[비공식 프로젝트 / 상표 고지]
+
+이 소프트웨어는 한국 협업툴 "플로우(flow.team)"의 Open API를 호출하기 위한
+비공식(unofficial) Python 래퍼입니다. 플로우 운영사와 공식적인 관련이 없으며,
+공식 지원을 제공하지 않습니다.
+
+"FLOW" 및 "flow.team" 명칭·상표, 그리고 플로우 Open API 자체(명세·서비스 포함)에
+대한 모든 권리는 해당 운영사에 있습니다. 본 라이선스(Apache License 2.0)는
+이 래퍼 코드에만 적용되며, 플로우의 API·서비스·상표에 대한 어떠한 권리도
+부여하지 않습니다(Apache License 2.0 제6조 참고).
+
+플로우 Open API를 사용할 때에는 플로우의 공식 이용약관 및 API 정책을 따라야 합니다.
+공식 문서: https://api.flow.team
